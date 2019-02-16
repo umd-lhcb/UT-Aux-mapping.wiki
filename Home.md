@@ -1,2 +1,2 @@
 ## Special treatments to different netlists
-* COMET and COMET DB
+* [[COMET and COMET DB]]
