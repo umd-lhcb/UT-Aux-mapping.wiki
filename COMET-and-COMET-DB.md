@@ -15,4 +15,5 @@
   | `IC3-163` | `J6-76` |
   | `IC3-164` | `J6-80` |
   | `IC3-165` | `J6-82` |
+
   These 6 pairs of differential lines are terminated by a R-C. By default, net hopper assumes capacitors to be wires. In this case, capacitors are assumed to be open to avoid connecting these differential lines together
