@@ -29,5 +29,5 @@
   ```
   The following regular expression in Python would exclude `RN5, RN6, RN9`:
   ```
-  r'^RN((?!5|6|9)\d+)$'
+  r'^RN((?!5$|6$|9$)\d+)$'
   ```
