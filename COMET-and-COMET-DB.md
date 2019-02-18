@@ -27,3 +27,7 @@
   ```
   RN5, RN6, RN9, RN12, RN15, RN18, RN21, RN24, RN27, RN39, RN30, RN33, RN36
   ```
+  The following regular expression in Python would exclude `RN5, RN6, RN9`:
+  ```
+  r'^RN((?!5|6|9)\d+)$'
+  ```
