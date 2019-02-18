@@ -1,4 +1,4 @@
-* COMET and COMET DB has special resistors `RNXX`. These resistors have 8 legs, instead of 2. However, they can be break into 4 equivalent resistors, thus making the existing net hopper usable.
+* COMET and COMET DB have special resistors `RNXX`. These resistors have 8 legs, instead of 2. However, they can be break into 4 equivalent resistors, thus making the existing net hopper usable.
 * COMET has 6 pairs of special differential pairs. With default net hopper setting, each of the positive and negative pairs are connected. We list them below:
 
   | FPGA pin (`IC3`) | connector pin (`J4` or `J6`) |
@@ -19,3 +19,5 @@
   These 6 pairs of differential lines are terminated by a R-C. By default, net hopper assumes capacitors to be wires. In this case, capacitors are assumed to be open to avoid connecting these differential lines together
 
   However, if we don't hop through capacitors, there's no direct connection between FPGA and `J4, 6`. In the end, these special cases are removed first (so that bijections can be created), then manually added back.
+
+* COMET DB has weird differential connection pattern that connects basically every pin to `GND`, if we hop through capacitors.
