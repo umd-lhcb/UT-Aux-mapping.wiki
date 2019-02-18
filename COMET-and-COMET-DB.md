@@ -23,4 +23,4 @@
 
 * COMET DB has weird differential connection pattern that connects basically every pin to `GND`, if we hop through capacitors. 
 
-* For COMET DB, even if we treat capacitors as open circuit, the net hopper still managed to connect most of `J4` and `J6` pins all together (all effectively in `DIFF_TERM_STV`).
+* For COMET DB, even if we treat capacitors as open circuit, the net hopper still managed to connect most of `J4` and `J6` pins (both positive and negative legs) all together (all effectively in `DIFF_TERM_STV`).
