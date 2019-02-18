@@ -2,4 +2,4 @@
 * [[COMET and COMET DB]]
 
 ## Validations
-* [[COMET and COMET DB]]
+* [[Unitarity]]
