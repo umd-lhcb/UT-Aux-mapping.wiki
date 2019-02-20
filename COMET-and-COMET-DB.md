@@ -1,3 +1,8 @@
+* On COMET, `IC3_{1,2}` are two doubly-degenerate FPGAs, and they are connected to `J{4,6}_{1,2}` accordingly. `J{4,6}_1` are then connected to `J1`, `J{4,6}_2` to `J2`. Because the doubly-degenerated nature of a COMET board, it is sufficient to just survey:
+  ```
+  IC3_1 -> J{4,6}_1 -> COMET DB -> J{4,6}_1 -> J1
+  ```
+
 * COMET and COMET DB have special resistors `RNXX`. These resistors have 8 legs, instead of 2. However, they can be break into 4 equivalent resistors, thus making the existing net hopper usable.
 
 * COMET has 6 pairs of special differential pairs. With default net hopper setting, each of the positive and negative pairs are connected. We list them below:
