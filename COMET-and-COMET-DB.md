@@ -26,7 +26,7 @@
 
   However, if we don't hop through capacitors, there's no direct connection between FPGA and `J4, 6`. In the end, these special cases are removed first (so that bijections can be created), then manually added back.
 
-* COMET DB has weird differential connection pattern that connects basically every pin to `GND`, if we hop through capacitors. 
+* COMET DB has weird differential connection pattern that connects basically every pin to `GND`, if we hop through capacitors. This useless net can be removed by requiring node `(J4, 5)` not in list.
 
 * For COMET DB, even if we treat capacitors as open circuit, the net hopper still managed to connect most of `J4` and `J6` pins (both positive and negative legs) all together (all effectively in `DIFF_TERM_STV`). We need to exclude the following `RN` resistors in net hopping:
   ```
