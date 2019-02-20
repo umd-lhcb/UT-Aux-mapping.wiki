@@ -9,4 +9,11 @@
 
 * Pathfinder
   * There are a total of 145 connections from all 4 COMET connectors to the 11-th DCB slot (`JD10`). This is OK, because total elink number is 72, and 145 > 72.
-  * Looking at a single COMET connector `COMET_A_J1`, there are a total of 32 connections to `JD10`. This is weird.
+  * There are a total of 144 connections from `COMET_{A,B}_J{1,2}` to `JD10`:
+
+    | connector name | number of connections to `JD10` |
+    |---|---|
+    | `COMET_A_J1` | 32 |
+    | `COMET_A_J2` | 32 |
+    | `COMET_B_J1` | 40 |
+    | `COMET_B_J2` | 40 |
