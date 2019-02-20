@@ -6,3 +6,6 @@
 
 * COMET DB
   * The number 48 comes from the fact that on COMET DB, there are 60 connections that start with `FPGA_STV`, out of which 12 connections do not go out of the DB, because they are terminated by 2 RJ45 connectors.
+
+* Pathfinder
+  * Naively, there are a total of 146 connections from all 4 COMET connectors to the 11-th DCB slot (`JD10`). This is OK, because total elink number is 72, and 146 > 72.
