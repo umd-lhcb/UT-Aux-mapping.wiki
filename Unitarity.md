@@ -17,5 +17,7 @@
   | `COMET_B_J1` | 40 |
   | `COMET_B_J2` | 40 |
 
+* Note that on Pathfinder, there are maximally 40 connections between a COMET connector and `JD10`, but there are 48 COMET FPGA connections coming out of each COMET `J1/J2` connector. This is because some of the FPGA signals are intended for SALT readout, thus are not going to the DCB testing slot `JD10`.
+
 ## DCB
 * There are 156 connections between `J3` and all 6 data GBTxs.
