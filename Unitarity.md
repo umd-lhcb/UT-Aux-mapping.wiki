@@ -20,4 +20,4 @@
 * Note that on Pathfinder, there are maximally 40 connections between a COMET connector and `JD10`, but there are 48 COMET FPGA connections coming out of each COMET `J1/J2` connector. This is because some of the FPGA signals are intended for SALT readout, thus are not going to the DCB testing slot `JD10`.
 
 ## DCB
-* There are 156 connections between `J3` and all 6 data GBTxs.
+* There are 156 connections between `J3` and all 6 data GBTxs. So we need to remove 12 connections. In the first filtering stage, I required that for DCB, we only keep compnents that are in nets with `_ELK_` as part of the netname. This correctly reduces the number of connections between `J3` and data GBTxs to 144.
