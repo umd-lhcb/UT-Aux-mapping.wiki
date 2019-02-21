@@ -1,3 +1,4 @@
+## COMET
 * On COMET, `IC3_{1,2}` are two doubly-degenerate FPGAs, and they are connected to `J{4,6}_{1,2}` accordingly. `J{4,6}_1` are then connected to `J1`, `J{4,6}_2` to `J2`. It seems that `J1` and `J2` are not really equivalent after all.
 
 * COMET and COMET DB have special resistors `RNXX`. These resistors have 8 legs, instead of 2. However, they can be break into 4 equivalent resistors, thus making the existing net hopper usable.
@@ -23,6 +24,9 @@
 
   However, if we don't hop through capacitors, there's no direct connection between FPGA and `J4, 6`. In the end, these special cases are removed first (so that bijections can be created), then manually added back.
 
+* On COMET, `J1` and `J2` pins have the following relation: `J2 pin x` <-> `J1 pin x+2`.
+
+## COMET DB
 * COMET DB has weird differential connection pattern that connects basically every pin to `GND`, if we hop through capacitors. This useless net can be removed by requiring node `(J4, 5)` not in list.
 
 * For COMET DB, even if we treat capacitors as open circuit, the net hopper still managed to connect most of `J4` and `J6` pins (both positive and negative legs) all together (all effectively in `DIFF_TERM_STV`). We need to exclude the following `RN` resistors in net hopping:
