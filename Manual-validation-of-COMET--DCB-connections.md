@@ -1,6 +1,11 @@
-# COMET -> Pathfinder (Ben, Nitzan)
+## COMET -> Pathfinder (Ben, Nitzan)
 
 *THE FOLLOWING FIVE CONNECTIONS FOR J4 NEED TO BE UPDATED*
+
+| COMET | COMET DB | COMET |
+|---|---|---|
+| COMET FPGA | 
+
 *COMET*[IC3A-203 -> STV_DIFFIO_14_P -> FPGA_STVD_14_P -> J4-16]
 *COMETdb*[J4-16 -> Cx_PAIR_14_P -> FPGA_STV_D_14_P -> J4-15]
 *COMET*[J4-15 -> Cx_PAIR_14_P -> CE_PAIR_14_P/CW_PAIR_14_P -> J1-65/J2-63]
@@ -25,4 +30,4 @@
 *COMETdb*[J6-81 -> FPGA_STV_D_20_P -> Cx_PAIR_20_P -> J6-100]
 *COMET*[J6-99 -> Cx_PAIR_20_P -> CE_PAIR_20_P/CW_PAIR_20_P -> J1-98/J2-96]
 
-# Pathfinder -> DCB (Jorge, Raymond)
+## Pathfinder -> DCB (Jorge, Raymond)
