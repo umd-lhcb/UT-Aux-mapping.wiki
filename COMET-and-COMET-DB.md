@@ -26,6 +26,8 @@
 
 * On COMET, `J1` and `J2` pins have the following relation: `J2 pin x` <-> `J1 pin x+2`.
 
+* On COMET, `J4` and `J6` odd `pin x` <-> COMET DB `pin x+1`, even `pin x+1` <-> COMET DB `pin x`
+
 ## COMET DB
 * COMET DB has weird differential connection pattern that connects basically every pin to `GND`, if we hop through capacitors. This useless net can be removed by requiring node `(J4, 5)` not in list.
 
