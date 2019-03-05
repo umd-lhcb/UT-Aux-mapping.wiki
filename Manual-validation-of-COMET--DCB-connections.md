@@ -26,4 +26,16 @@
 *COMETdb*[J6-81 -> FPGA_STV_D_20_P -> Cx_PAIR_20_P -> J6-100]
 *COMET*[J6-99 -> Cx_PAIR_20_P -> CE_PAIR_20_P/CW_PAIR_20_P -> J1-98/J2-96]
 
+*Comet*IC3E87-> STVDIFFIO_22_P -> FPGA_STVD_22_P->J6 50
+*Comet Daughter Board* J650 -> GND
+
+*Comet* IC3D116 ->STV_DIFF_IO_27_N -> FPGA_STV_D_27_N -> J6 25
+*Comet Daughter Board* J6 25 -> FPGA_STV_D_26_P -> FPGA_RJ45_26_P ->J2 8
+*Comet* J2 8 -> GND
+
+*Comet* ICH5 ->STV_DIFFIO_16_P -> FPGA_STVD_16_P -> J4 4
+*Comet Daughter Board* J4 4 -> Cx_PAIR_16_P -> FPGA_STV_D_16_P ->J4 3
+*Comet* J4 3 -> CX_Pair_16_P -> CE_Pair_16_P/ CW_Pair_16_P -> J1 77 /J2 93
+
+
 ## Pathfinder -> DCB (Jorge, Raymond)
