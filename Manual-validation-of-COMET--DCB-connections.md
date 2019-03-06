@@ -26,16 +26,24 @@
 *COMETdb*[J6-81 -> FPGA_STV_D_20_P -> Cx_PAIR_20_P -> J6-100]
 *COMET*[J6-99 -> Cx_PAIR_20_P -> CE_PAIR_20_P/CW_PAIR_20_P -> J1-98/J2-96]
 
-*Comet*IC3E87-> STVDIFFIO_22_P -> FPGA_STVD_22_P->J6 50
-*Comet Daughter Board* J650 -> GND
+*Comet* IC3E-87-> STVDIFFIO_22_P -> FPGA_STVD_22_P->J6 50
+*Comet Daughter Board* J6-49 -> FPGA_STV_D_22_N -> CX_Pair_22_N -> J6-68
+*Comet* J6-67 ->CX_Pair_22_N -> CW_Pair_22_N/ CE_Pair_22_N -> J2-82/J1-84
 
-*Comet* IC3D116 ->STV_DIFF_IO_27_N -> FPGA_STV_D_27_N -> J6 25
-*Comet Daughter Board* J6 25 -> FPGA_STV_D_26_P -> FPGA_RJ45_26_P ->J2 8
-*Comet* J2 8 -> GND
+*Comet* IC3D-116 ->STV_DIFF_IO_27_N -> FPGA_STV_D_27_N -> J6 25
+*Comet Daughter Board* J6 26 -> FPGA_STV_D_27_N -> FPGA_RJ45_27_N ->J1 1
+*Comet* J1 1T -> GND ?
 
-*Comet* ICH5 ->STV_DIFFIO_16_P -> FPGA_STVD_16_P -> J4 4
+*Comet* IC3H-5 ->STV_DIFFIO_16_P -> FPGA_STVD_16_P -> J4 4
 *Comet Daughter Board* J4 4 -> Cx_PAIR_16_P -> FPGA_STV_D_16_P ->J4 3
 *Comet* J4 3 -> CX_Pair_16_P -> CE_Pair_16_P/ CW_Pair_16_P -> J1 77 /J2 93
 
+*Comet* IC3E-98 -> STV_DIFFIO_26_P -> FPGA_STVD_26_P ->J6-26
+*Comet DB* J6-25 -> FPGA_STVD_26_P -> FPGA_RJ45_26_P ->J2-8
+*Comet* J2-8 -> GND?
+
+*Comet* IC3E-90 -> STV_DIFFIO_23_N -> FPGA_STVD_23_N -> J6-46
+*Comet DB* J6-45 -> FPGA_STVD_23_P -> Cx_PAIR_23_P -J6-64
+*Comet* J6-63 -> Cx_PAIR_23_P -> CW_PAIR_23_P/CE_PAIR_23_P -> J2-78/ J1-80
 
 ## Pathfinder -> DCB (Jorge, Raymond)
