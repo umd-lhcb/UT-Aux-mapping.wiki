@@ -46,4 +46,8 @@
 *Comet DB* J6-45 -> FPGA_STVD_23_P -> Cx_PAIR_23_P -J6-64
 *Comet* J6-63 -> Cx_PAIR_23_P -> CW_PAIR_23_P/CE_PAIR_23_P -> J2-78/ J1-80
 
+*Comet* IC3H-5 -> STV_DIFFIO_16_P -> FPGA_STVD_16_P -> J4-4
+*Comet DB* J4-4 -> Cx_PAIR_16_P -> FPGA_STVD_16_P -> J4-3
+*Comet* J4-3 -> Cx_Pair_16_P -> CW_Pair_16_P/CE_Pair_16_P -> J2-75/ J1-77
+
 ## Pathfinder -> DCB (Jorge, Raymond)
