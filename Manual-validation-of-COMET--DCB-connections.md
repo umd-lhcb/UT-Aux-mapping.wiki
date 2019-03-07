@@ -5,8 +5,6 @@
 | COMET FPGA | intermediate | COMET `J4/6` | COMET DB `J4/6` | intermediate | COMET DB `J4/6` | COMET `J4/6` | intermediate | COMET `J1/2` | consistent with mapping file (Y/N) |
 |---|---|---|---|---|---|---|---|---|---|
 | `IC3A-203` | `STV_DIFFIO_14_P -> FPGA_STVD_14_P` | `J4-16` | `J4-16` | `Cx_PAIR_14_P -> FPGA_STV_D_14_P` | `J4-15` | `J4-15` | `Cx_PAIR_14_P -> CE_PAIR_14_P/CW_PAIR_14_P` | `J1-65/J2-63` | Y |
-
-| COMET FPGA | intermediate | COMET `J4/6` | COMET DB `J4/6` | intermediate | COMET DB `J4/6` | COMET `J4/6` | intermediate | COMET `J1/2` | consistent with mapping file (Y/N) |
 |---|---|---|---|---|---|---|---|---|---|
 | `IC3A-196` | `STV_DIFFIO_11_P -> FPGA_STVD_11_P` | `J4-34` | `J4-34` | `Cx_PAIR_11_P -> FPGA_STV_D_11_P` | `J4-33` | `J4-33` | `Cx_PAIR_11_P -> CE_PAIR_11_P/CW_PAIR_11_P` | `J1-47/J2-45` | Y |
 
