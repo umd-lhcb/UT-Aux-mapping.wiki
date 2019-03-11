@@ -23,5 +23,5 @@
 | `J2-77 ` | ` CW_PAIR_16_N -> CWP16_N ` | `(JD10F-F38) DC1_ELK_CH10_P ` | `GBTX_ELK_CH10_P` | `U2_IC2A-P17` | Y |
 | `J2-63 ` | ` CW_PAIR_14_P -> CWP14_P ` | `(JD10A-A24) DC3_ELK_CH1_P ` | `GBTX_ELK_CH1_P` | `U4_IC2A-V7` | Y |
 | `J2-15 ` | ` CW_PAIR_6_P -> CWP6_P ` | `(JD10B-B6) DC5_ELK_CH2_P ` | `GBTX_ELK_CH2_P` | `U6_IC2A-A15` | Y |
-| `J1-95 ` | ` CE_PAIR_19_P -> CEP19_P ` | `(JD10C-C4) DC5_ELK_CH4_P` | `GBTX_ELK_CH4_P` | `U1_IC2A-U6` | **N**|
+| `J1-95 ` | ` CE_PAIR_19_P -> CEP19_P ` | `(JD10E-E47) DC0_ELK_CH9_N` | `GBTX_ELK_CH9_N` | `U1_IC2-E11` | Y |
 | `J1-84 ` | ` CE_PAIR_22_N -> CEP22_N ` | `(JD10D-D26) DC3_ELK_CH7_P` | `GBTX_ELK_CH7_P` | `U3_IC2A-F7` | Y?|
