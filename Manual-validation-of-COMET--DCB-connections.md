@@ -16,3 +16,10 @@
 | `IC3H-5` | `STV_DIFFIO_16_P -> FPGA_STVD_16_P` | `J4-4` | `J4-3` | `FPGA_STVD_16_P -> Cx_PAIR_16_P` | `J4-4` | `J4-3` | `Cx_Pair_16_P -> CW_Pair_16_P/CE_Pair_16_P` | `J2-75/J1-77` | Y |
 
 ## Pathfinder -> DCB (Jorge, Raymond)
+
+
+| DCB | intermediate | COMET `J4/6` | COMET DB `J4/6` | intermediate | COMET DB `J4/6` | COMET `J4/6` | intermediate | COMET `J1/2` | consistent with mapping file (Y/N) |
+|---|---|---|---|---|---|---|---|---|---|
+| `DC1_ELKS.GBTX_ELK_CH10_1_N ` | ` x -> x ` | `x` | `` | `x -> x` | `x` | `x` | `x -> x` | `x` | Y/N |
+| `DC3_ELKS.GBTX_ELK_CH1_1_P` | ` x -> x ` | `x` | `` | `x -> x` | `x` | `x` | `x -> x` | `x` | Y/N |
+| `DC5_ELKS.GBTX_ELK_CH2_1_P` | ` x -> x ` | `x` | `` | `x -> x` | `x` | `x` | `x -> x` | `x` | Y/N |
