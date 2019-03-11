@@ -19,7 +19,7 @@
 
 
 | COMET Pin | COMET -> Pathfinder | (Location) DCB Pin | DCB -> GBTX | GBTX | consistent with mapping file (Y/N) |
-|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|
 | `J2-77 ` | ` CW_PAIR_16_N -> CWP16_N ` | `(JD10F-F38) DC1_ELK_CH10_P ` | `GBTX_ELK_CH10_P` | `U2_IC2A-P17` | Y |
 | `J2-63 ` | ` CW_PAIR_14_P -> CWP14_P ` | `(JD10A-A24) DC3_ELK_CH1_P ` | `GBTX_ELK_CH1_P` | `U4_IC2A-V7` | Y |
 | `J2-15 ` | ` CW_PAIR_6_P -> CWP6_P ` | `(JD10B-B6) DC5_ELK_CH2_P ` | `GBTX_ELK_CH2_P` | `U6_IC2A-A15` | Y |
