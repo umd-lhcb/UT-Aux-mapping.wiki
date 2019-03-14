@@ -25,3 +25,5 @@
 | `B-J2-15 ` | ` CW_PAIR_6_P -> CWP6_P ` | `(JD10B-B6) DC5_ELK_CH2_P ` | `GBTX_ELK_CH2_P` | `U6_IC2A-A15` | Y |
 | `A-J1-95 ` | ` CE_PAIR_19_P -> CEP19_P ` | `(JD10E-E47) DC0_ELK_CH9_N` | `GBTX_ELK_CH9_N` | `U1_IC2-E11` | Y |
 | `B-J1-84 ` | ` CE_PAIR_22_N -> CEP22_N ` | `(JD10D-D26) DC3_ELK_CH7_P` | `GBTX_ELK_CH7_P` | `U3_IC2A-F7` | Y |
+
+Raymond's Temporary Pathfinder --> DCB Mapping File: https://docs.google.com/document/d/1UEeXxjwVv9Kt5sN-6gMwhJ272XXrEOHfnx0d6_EMg5g/edit?usp=sharing
